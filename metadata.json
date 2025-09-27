@@ -1,0 +1,7 @@
+{
+  "name": "AI Family Portrait Generator",
+  "description": "An AI-powered application that enhances photos into family portraits using your camera and a text prompt.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
